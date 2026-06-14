@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+*.egg-info/
+.coverage
+htmlcov/
+*.cache/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.eslintcache
+.parcel-cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+*.p12
+
+# Database
+*.db
+*.sqlite3
+pgdata/
+
+# IDEs and OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker / Local scripts
+docker-compose.override.yml
+setup.ps1
+run.ps1
+stop.ps1
+
+# Media and large binary formats (excluding screenshots in docs/screenshots)
+*.pdf
+*.aup3
+*.mp3
+*.wav
+*.mp4
+*.zip
+*.tar.gz
+*.rar

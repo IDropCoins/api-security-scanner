@@ -1,0 +1,53 @@
+# Git and IDEs
+.git
+.gitignore
+.vscode
+.idea
+.pre-commit-config.yaml
+justfile
+README.md
+walkthrough.md
+task.md
+implementation_plan.md
+
+# Build and dependency directories
+node_modules
+dist
+build
+venv
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.egg-info
+*.cache
+.mypy_cache
+.ruff_cache
+.pytest_cache
+
+# Database data
+pgdata
+
+# Local environment and keys
+.env
+.env.local
+.env.*
+*.pem
+*.key
+*.cert
+*.crt
+
+# Media and documents
+*.pdf
+*.aup3
+*.jpg
+*.png
+*.mp3
+*.wav
+*.mp4
+docs/screenshots
+
+# Local OS files
+.DS_Store
+Thumbs.db

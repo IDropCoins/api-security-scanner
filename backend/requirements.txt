@@ -1,0 +1,23 @@
+# Auto-generated from pyproject.toml dependencies
+# FastAPI and server
+fastapi==0.128.0
+uvicorn[standard]==0.40.0
+python-multipart==0.0.27
+# Database
+sqlalchemy==2.0.46
+psycopg2-binary==2.9.11
+alembic>=1.18.3
+# Security
+slowapi==0.1.9
+python-jose[cryptography]==3.5.0
+bcrypt==5.0.0
+# HTTP client for scanners
+requests==2.32.5
+httpx==0.28.1
+aiohttp==3.14.0
+# Settings management
+pydantic==2.12.5
+pydantic-settings==2.12.0
+python-dotenv==1.2.2
+# Utilities
+email-validator==2.3.0
